@@ -1,0 +1,6 @@
+Ivan, Olena, Petro
+Ivan, Petro, Olena
+Olena, Ivan, Petro
+Olena, Petro, Ivan
+Petro, Ivan, Olena
+Petro, Olena, Ivan
